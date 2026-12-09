@@ -1,4 +1,3 @@
- 
 Badges:
 [![An image of @soumyaghosh2006's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/soumyaghosh2006)](https://holopin.io/@soumyaghosh2006) 
 
@@ -95,14 +94,6 @@ I'm a Computer Science Engineering student at **KIIT University** who enjoys bui
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=SoumyaGhosh2006&theme=tokyonight&hide_border=true&background=0d1117" alt="streak"/>
-</p>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SoumyaGhosh2006/SoumyaGhosh2006/output/snake.svg" alt="snake animation"/>
 </p>
 
 <br/>
